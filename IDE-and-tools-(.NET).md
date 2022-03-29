@@ -12,3 +12,6 @@
 
 ## Tools
 
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Is an easy-to-install application for your Mac or Windows environment that enables you to build and share containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Compose, Docker Content Trust, Kubernetes, and Credential Helper.
+* [Postman](https://www.postman.com/product/tools/) - Is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.
+
