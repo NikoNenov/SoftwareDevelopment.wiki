@@ -2,6 +2,7 @@
 
 * [Microsoft Visual Studio](https://en.wikipedia.org/wiki/Microsoft_Visual_Studio) Professional or Enterprise
 * [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)
+* [NDepend](https://www.ndepend.com/)
 
 ## Visual Studio Marketplace
 
@@ -13,5 +14,7 @@
 ## Tools
 
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/) - Is an easy-to-install application for your Mac or Windows environment that enables you to build and share containerized applications and microservices. Docker Desktop includes Docker Engine, Docker CLI client, Docker Compose, Docker Content Trust, Kubernetes, and Credential Helper.
-* [Postman](https://www.postman.com/product/tools/) - Is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.
+* [Postman](https://www.postman.com/product/tools/) - Is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration, so you can create better APIs faster.
+* [grepWin](https://github.com/stefankueng/grepWin) - Regular expression search and replace for Windows.
+* [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly.
 
