@@ -6,9 +6,12 @@
 
 ## Visual Studio Marketplace
 
-* [ReSharper](https://www.jetbrains.com/resharper/) - Makes Visual Studio a much better IDE (Code analysis, Refactorings, Navigation and search, Code generation)
-* [ResXManager](https://marketplace.visualstudio.com/items?itemName=TomEnglert.ResXManager) - The most popular tool to manage localization of all kind of applications with resx-based resources.
+* [ReSharper](https://www.jetbrains.com/resharper/) makes Visual Studio a much better IDE (Code analysis, Refactorings, Navigation and search, Code generation)
+* [ResXManager](https://marketplace.visualstudio.com/items?itemName=TomEnglert.ResXManager) the most popular tool to manage localization of all kind of applications with resx-based resources.
 * [VSColorOutput](https://mike-ward.net/vscoloroutput/) - Extension to colorize your build and debug output.
-* [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml) - Is a component that allows to quickly write UML and non-UML diagrams. 
+* [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml) is a component that allows to quickly write UML and non-UML diagrams. 
 
 ## Assembly browser and decompiler
+
+* [ILSpy](https://github.com/icsharpcode/ILSpy) is the open-source .NET assembly browser and decompiler.
+* [dnSpy](https://github.com/dnSpy/dnSpy) is a debugger and .NET assembly editor. You can use it to edit and debug assemblies even if you don't have any source code available.
