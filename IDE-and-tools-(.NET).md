@@ -15,3 +15,6 @@
 
 * [ILSpy](https://github.com/icsharpcode/ILSpy) is the open-source .NET assembly browser and decompiler.
 * [dnSpy](https://github.com/dnSpy/dnSpy) is a debugger and .NET assembly editor. You can use it to edit and debug assemblies even if you don't have any source code available.
+* [dotPeek](https://www.jetbrains.com/decompiler/) is the free decompiler by Jetbrains. It runs as standalone and is also naturally integrated within Resharper and thus, within Visual Studio.
+* [JustDecompile](https://github.com/telerik/JustDecompileEngine) is published by Telerik and is a free, powerful and polished .NET Decompiler tool made by a leading tools & components corporation.
+
