@@ -12,3 +12,7 @@
 * [dnGrep](https://github.com/dnGrep/dnGrep) - Allows you to search across files with easy-to-read results. Search through text files, Word and Excel documents, PDFs, and archives using text, regular expression, XPath, and phonetic queries. dnGrep includes search-and-replace, whole-file preview, right-click search in File Explorer, and much more.
 * [grepWin](https://github.com/stefankueng/grepWin) - Regular expression search and replace for Windows.
 * [Everything](https://www.voidtools.com/) - Locate files and folders by name instantly.
+
+## System monitor
+
+* [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) is a freeware task manager and system monitor.
