@@ -10,3 +10,5 @@
 * [ResXManager](https://marketplace.visualstudio.com/items?itemName=TomEnglert.ResXManager) - The most popular tool to manage localization of all kind of applications with resx-based resources.
 * [VSColorOutput](https://mike-ward.net/vscoloroutput/) - Extension to colorize your build and debug output.
 * [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml) - Is a component that allows to quickly write UML and non-UML diagrams. 
+
+## Assembly browser and decompiler
